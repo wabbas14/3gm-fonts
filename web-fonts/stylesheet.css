@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Hello-Handmade Sans';
+    src: url('HelloHandmadeSansRegular.woff2') format('woff2'),
+        url('HelloHandmadeSansRegular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
